@@ -1,0 +1,1854 @@
+﻿{
+    "blocked_stubs":  [
+                          {
+                              "folder":  "big",
+                              "file":  "c1.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "c2.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "c5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "rb3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "rnb3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "rnb5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "v3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "v4.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "wp1.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "zb4.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "big",
+                              "file":  "zb5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "c1.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "c2.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "c5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "rb3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "rnb3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "rnb5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "v3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "v4.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "small",
+                              "file":  "zb5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g1.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g11.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g13.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g18.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g19.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g2.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g3.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g4.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g40.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g41.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g5.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g6.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g7.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g8.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          },
+                          {
+                              "folder":  "gallery",
+                              "file":  "g9.html",
+                              "reason":  "Kaspersky Standard antivirus block page (HTTP 499)"
+                          }
+                      ],
+    "copied":  [
+                   {
+                       "source":  "images/bamboo.jpg",
+                       "dest":  "assets/images/service/bamboo.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  24.7
+                   },
+                   {
+                       "source":  "images/banner1.jpg",
+                       "dest":  "assets/images/service/banner1.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  123.1
+                   },
+                   {
+                       "source":  "images/banner10.jpg",
+                       "dest":  "assets/images/service/banner10.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  159.8
+                   },
+                   {
+                       "source":  "images/banner2.jpg",
+                       "dest":  "assets/images/service/banner2.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  135.2
+                   },
+                   {
+                       "source":  "images/banner3.jpg",
+                       "dest":  "assets/images/service/banner3.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  93.6
+                   },
+                   {
+                       "source":  "images/banner4.jpg",
+                       "dest":  "assets/images/service/banner4.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  110.4
+                   },
+                   {
+                       "source":  "images/banner4a.jpg",
+                       "dest":  "assets/images/service/banner4a.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  82.9
+                   },
+                   {
+                       "source":  "images/banner5.jpg",
+                       "dest":  "assets/images/service/banner5.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  73.7
+                   },
+                   {
+                       "source":  "images/banner6.jpg",
+                       "dest":  "assets/images/service/banner6.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  184.7
+                   },
+                   {
+                       "source":  "images/banner7.jpg",
+                       "dest":  "assets/images/service/banner7.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  92.5
+                   },
+                   {
+                       "source":  "images/banner8.jpg",
+                       "dest":  "assets/images/service/banner8.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  100.3
+                   },
+                   {
+                       "source":  "images/banner9.jpg",
+                       "dest":  "assets/images/service/banner9.jpg",
+                       "width":  1600,
+                       "height":  500,
+                       "sizeKB":  129.8
+                   },
+                   {
+                       "source":  "images/c1.jpg",
+                       "dest":  "assets/images/clients/c1.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  16.3
+                   },
+                   {
+                       "source":  "images/c10.jpg",
+                       "dest":  "assets/images/clients/c10.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  16.6
+                   },
+                   {
+                       "source":  "images/c11.jpg",
+                       "dest":  "assets/images/clients/c11.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  14.7
+                   },
+                   {
+                       "source":  "images/c12.jpg",
+                       "dest":  "assets/images/clients/c12.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  16
+                   },
+                   {
+                       "source":  "images/c13.jpg",
+                       "dest":  "assets/images/clients/c13.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  15.1
+                   },
+                   {
+                       "source":  "images/c14.jpg",
+                       "dest":  "assets/images/clients/c14.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  13.7
+                   },
+                   {
+                       "source":  "images/c15.jpg",
+                       "dest":  "assets/images/clients/c15.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18.1
+                   },
+                   {
+                       "source":  "images/c16.jpg",
+                       "dest":  "assets/images/clients/c16.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18.4
+                   },
+                   {
+                       "source":  "images/c17.jpg",
+                       "dest":  "assets/images/clients/c17.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18.1
+                   },
+                   {
+                       "source":  "images/c18.jpg",
+                       "dest":  "assets/images/clients/c18.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  13.5
+                   },
+                   {
+                       "source":  "images/c19.jpg",
+                       "dest":  "assets/images/clients/c19.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  20.3
+                   },
+                   {
+                       "source":  "images/c2.jpg",
+                       "dest":  "assets/images/clients/c2.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18.1
+                   },
+                   {
+                       "source":  "images/c20.jpg",
+                       "dest":  "assets/images/clients/c20.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18
+                   },
+                   {
+                       "source":  "images/c3.jpg",
+                       "dest":  "assets/images/clients/c3.jpg",
+                       "width":  200,
+                       "height":  40,
+                       "sizeKB":  16.8
+                   },
+                   {
+                       "source":  "images/c4.jpg",
+                       "dest":  "assets/images/clients/c4.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  14.4
+                   },
+                   {
+                       "source":  "images/c5.jpg",
+                       "dest":  "assets/images/clients/c5.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  15.8
+                   },
+                   {
+                       "source":  "images/c6.jpg",
+                       "dest":  "assets/images/clients/c6.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  15.6
+                   },
+                   {
+                       "source":  "images/c7.jpg",
+                       "dest":  "assets/images/clients/c7.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  18.3
+                   },
+                   {
+                       "source":  "images/c8.jpg",
+                       "dest":  "assets/images/clients/c8.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  14.5
+                   },
+                   {
+                       "source":  "images/c9.jpg",
+                       "dest":  "assets/images/clients/c9.jpg",
+                       "width":  200,
+                       "height":  50,
+                       "sizeKB":  13.3
+                   },
+                   {
+                       "source":  "images/carpet.jpg",
+                       "dest":  "assets/images/service/carpet.jpg",
+                       "width":  200,
+                       "height":  150,
+                       "sizeKB":  27.4
+                   },
+                   {
+                       "source":  "images/g46.jpg",
+                       "dest":  "assets/images/service/g46.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  10.2
+                   },
+                   {
+                       "source":  "images/g48.jpg",
+                       "dest":  "assets/images/service/g48.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9
+                   },
+                   {
+                       "source":  "images/g49.jpg",
+                       "dest":  "assets/images/service/g49.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  10.4
+                   },
+                   {
+                       "source":  "images/g50.jpg",
+                       "dest":  "assets/images/service/g50.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9.8
+                   },
+                   {
+                       "source":  "images/img5.jpg",
+                       "dest":  "assets/images/service/img5.jpg",
+                       "width":  164,
+                       "height":  122,
+                       "sizeKB":  40
+                   },
+                   {
+                       "source":  "images/img6.jpg",
+                       "dest":  "assets/images/service/img6.jpg",
+                       "width":  164,
+                       "height":  122,
+                       "sizeKB":  35.7
+                   },
+                   {
+                       "source":  "images/img7.jpg",
+                       "dest":  "assets/images/service/img7.jpg",
+                       "width":  164,
+                       "height":  122,
+                       "sizeKB":  38.7
+                   },
+                   {
+                       "source":  "images/img8.jpg",
+                       "dest":  "assets/images/service/img8.jpg",
+                       "width":  164,
+                       "height":  122,
+                       "sizeKB":  40
+                   },
+                   {
+                       "source":  "images/logo.jpg",
+                       "dest":  "assets/images/brand/logo.jpg",
+                       "width":  550,
+                       "height":  101,
+                       "sizeKB":  19.8
+                   },
+                   {
+                       "source":  "images/nekha.jpg",
+                       "dest":  "assets/images/brand/nekha.jpg",
+                       "width":  225,
+                       "height":  52,
+                       "sizeKB":  14.2
+                   },
+                   {
+                       "source":  "images/Polycarbonate.jpg",
+                       "dest":  "assets/images/service/Polycarbonate.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  35.5
+                   },
+                   {
+                       "source":  "images/Rectractable-Awnings.jpg",
+                       "dest":  "assets/images/service/Rectractable-Awnings.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  29
+                   },
+                   {
+                       "source":  "images/roller-blinds.jpg",
+                       "dest":  "assets/images/service/roller-blinds.jpg",
+                       "width":  160,
+                       "height":  151,
+                       "sizeKB":  36.4
+                   },
+                   {
+                       "source":  "images/s1.jpg",
+                       "dest":  "assets/images/service/s1.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  35.5
+                   },
+                   {
+                       "source":  "images/s10.jpg",
+                       "dest":  "assets/images/service/s10.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  5.9
+                   },
+                   {
+                       "source":  "images/s11.jpg",
+                       "dest":  "assets/images/service/s11.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  30.2
+                   },
+                   {
+                       "source":  "images/s2.jpg",
+                       "dest":  "assets/images/service/s2.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  54.6
+                   },
+                   {
+                       "source":  "images/s3.jpg",
+                       "dest":  "assets/images/service/s3.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  32.5
+                   },
+                   {
+                       "source":  "images/s4.jpg",
+                       "dest":  "assets/images/service/s4.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  28.2
+                   },
+                   {
+                       "source":  "images/s5.jpg",
+                       "dest":  "assets/images/service/s5.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  29.3
+                   },
+                   {
+                       "source":  "images/s6.jpg",
+                       "dest":  "assets/images/service/s6.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  24.1
+                   },
+                   {
+                       "source":  "images/s7.jpg",
+                       "dest":  "assets/images/service/s7.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  27.5
+                   },
+                   {
+                       "source":  "images/s8.jpg",
+                       "dest":  "assets/images/service/s8.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  19.3
+                   },
+                   {
+                       "source":  "images/s9.jpg",
+                       "dest":  "assets/images/service/s9.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  26.9
+                   },
+                   {
+                       "source":  "images/triple.jpg",
+                       "dest":  "assets/images/service/triple.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  7.1
+                   },
+                   {
+                       "source":  "images/upholestry.jpg",
+                       "dest":  "assets/images/service/upholestry.jpg",
+                       "width":  200,
+                       "height":  150,
+                       "sizeKB":  31.9
+                   },
+                   {
+                       "source":  "images/vertical -blinds.jpg",
+                       "dest":  "assets/images/service/vertical--blinds.jpg",
+                       "width":  160,
+                       "height":  151,
+                       "sizeKB":  48
+                   },
+                   {
+                       "source":  "images/Vinly-Flooring.jpg",
+                       "dest":  "assets/images/service/Vinly-Flooring.jpg",
+                       "width":  250,
+                       "height":  150,
+                       "sizeKB":  5.1
+                   },
+                   {
+                       "source":  "big/aw1.jpg",
+                       "dest":  "assets/images/big/aw1.jpg",
+                       "width":  700,
+                       "height":  467,
+                       "sizeKB":  62.9
+                   },
+                   {
+                       "source":  "big/aw2.jpg",
+                       "dest":  "assets/images/big/aw2.jpg",
+                       "width":  700,
+                       "height":  525,
+                       "sizeKB":  59.9
+                   },
+                   {
+                       "source":  "big/aw3.jpg",
+                       "dest":  "assets/images/big/aw3.jpg",
+                       "width":  700,
+                       "height":  525,
+                       "sizeKB":  49
+                   },
+                   {
+                       "source":  "big/c3.JPG",
+                       "dest":  "assets/images/big/c3.JPG",
+                       "width":  400,
+                       "height":  293,
+                       "sizeKB":  34.6
+                   },
+                   {
+                       "source":  "big/c4.jpg",
+                       "dest":  "assets/images/big/c4.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  81.1
+                   },
+                   {
+                       "source":  "big/cb1.jpg",
+                       "dest":  "assets/images/big/cb1.jpg",
+                       "width":  500,
+                       "height":  395,
+                       "sizeKB":  25.3
+                   },
+                   {
+                       "source":  "big/cb2.jpg",
+                       "dest":  "assets/images/big/cb2.jpg",
+                       "width":  400,
+                       "height":  320,
+                       "sizeKB":  11.7
+                   },
+                   {
+                       "source":  "big/cb3.jpg",
+                       "dest":  "assets/images/big/cb3.jpg",
+                       "width":  640,
+                       "height":  480,
+                       "sizeKB":  38.5
+                   },
+                   {
+                       "source":  "big/cb4.jpg",
+                       "dest":  "assets/images/big/cb4.jpg",
+                       "width":  700,
+                       "height":  560,
+                       "sizeKB":  39.5
+                   },
+                   {
+                       "source":  "big/cb5.jpg",
+                       "dest":  "assets/images/big/cb5.jpg",
+                       "width":  500,
+                       "height":  406,
+                       "sizeKB":  23.1
+                   },
+                   {
+                       "source":  "big/mn1.jpg",
+                       "dest":  "assets/images/big/mn1.jpg",
+                       "width":  700,
+                       "height":  406,
+                       "sizeKB":  18.1
+                   },
+                   {
+                       "source":  "big/mn2.jpg",
+                       "dest":  "assets/images/big/mn2.jpg",
+                       "width":  700,
+                       "height":  504,
+                       "sizeKB":  30
+                   },
+                   {
+                       "source":  "big/mn3.jpg",
+                       "dest":  "assets/images/big/mn3.jpg",
+                       "width":  400,
+                       "height":  300,
+                       "sizeKB":  17.4
+                   },
+                   {
+                       "source":  "big/mn4.jpg",
+                       "dest":  "assets/images/big/mn4.jpg",
+                       "width":  474,
+                       "height":  480,
+                       "sizeKB":  18.5
+                   },
+                   {
+                       "source":  "big/mn5.jpg",
+                       "dest":  "assets/images/big/mn5.jpg",
+                       "width":  600,
+                       "height":  500,
+                       "sizeKB":  32.1
+                   },
+                   {
+                       "source":  "big/pc1.jpg",
+                       "dest":  "assets/images/big/pc1.jpg",
+                       "width":  720,
+                       "height":  386,
+                       "sizeKB":  37.6
+                   },
+                   {
+                       "source":  "big/pc2.jpg",
+                       "dest":  "assets/images/big/pc2.jpg",
+                       "width":  500,
+                       "height":  375,
+                       "sizeKB":  18.4
+                   },
+                   {
+                       "source":  "big/pvc1.jpg",
+                       "dest":  "assets/images/big/pvc1.jpg",
+                       "width":  1000,
+                       "height":  900,
+                       "sizeKB":  59.4
+                   },
+                   {
+                       "source":  "big/pvc2.jpg",
+                       "dest":  "assets/images/big/pvc2.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  137.3
+                   },
+                   {
+                       "source":  "big/pvc3.jpg",
+                       "dest":  "assets/images/big/pvc3.jpg",
+                       "width":  250,
+                       "height":  355,
+                       "sizeKB":  33.5
+                   },
+                   {
+                       "source":  "big/pvc4.jpg",
+                       "dest":  "assets/images/big/pvc4.jpg",
+                       "width":  1000,
+                       "height":  1333,
+                       "sizeKB":  159.3
+                   },
+                   {
+                       "source":  "big/pvc5.jpg",
+                       "dest":  "assets/images/big/pvc5.jpg",
+                       "width":  1000,
+                       "height":  1333,
+                       "sizeKB":  168.7
+                   },
+                   {
+                       "source":  "big/rb1.jpg",
+                       "dest":  "assets/images/big/rb1.jpg",
+                       "width":  740,
+                       "height":  441,
+                       "sizeKB":  54.4
+                   },
+                   {
+                       "source":  "big/rb2.jpg",
+                       "dest":  "assets/images/big/rb2.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  85.3
+                   },
+                   {
+                       "source":  "big/rb4.jpg",
+                       "dest":  "assets/images/big/rb4.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  63.3
+                   },
+                   {
+                       "source":  "big/rb5.jpg",
+                       "dest":  "assets/images/big/rb5.jpg",
+                       "width":  500,
+                       "height":  375,
+                       "sizeKB":  47
+                   },
+                   {
+                       "source":  "big/rnb1.jpg",
+                       "dest":  "assets/images/big/rnb1.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  76.4
+                   },
+                   {
+                       "source":  "big/rnb2.jpg",
+                       "dest":  "assets/images/big/rnb2.jpg",
+                       "width":  975,
+                       "height":  842,
+                       "sizeKB":  69.8
+                   },
+                   {
+                       "source":  "big/rnb4.jpg",
+                       "dest":  "assets/images/big/rnb4.jpg",
+                       "width":  1000,
+                       "height":  625,
+                       "sizeKB":  79.3
+                   },
+                   {
+                       "source":  "big/sf1.jpg",
+                       "dest":  "assets/images/big/sf1.jpg",
+                       "width":  700,
+                       "height":  525,
+                       "sizeKB":  42.5
+                   },
+                   {
+                       "source":  "big/sf2.jpg",
+                       "dest":  "assets/images/big/sf2.jpg",
+                       "width":  700,
+                       "height":  500,
+                       "sizeKB":  44.5
+                   },
+                   {
+                       "source":  "big/sf3.jpg",
+                       "dest":  "assets/images/big/sf3.jpg",
+                       "width":  400,
+                       "height":  267,
+                       "sizeKB":  14.4
+                   },
+                   {
+                       "source":  "big/sf4.jpg",
+                       "dest":  "assets/images/big/sf4.jpg",
+                       "width":  500,
+                       "height":  375,
+                       "sizeKB":  19.9
+                   },
+                   {
+                       "source":  "big/sf5.jpg",
+                       "dest":  "assets/images/big/sf5.jpg",
+                       "width":  640,
+                       "height":  480,
+                       "sizeKB":  24.5
+                   },
+                   {
+                       "source":  "big/so1.jpg",
+                       "dest":  "assets/images/big/so1.jpg",
+                       "width":  697,
+                       "height":  523,
+                       "sizeKB":  28.9
+                   },
+                   {
+                       "source":  "big/so2.jpg",
+                       "dest":  "assets/images/big/so2.jpg",
+                       "width":  700,
+                       "height":  501,
+                       "sizeKB":  51.6
+                   },
+                   {
+                       "source":  "big/so3.jpg",
+                       "dest":  "assets/images/big/so3.jpg",
+                       "width":  700,
+                       "height":  451,
+                       "sizeKB":  43.8
+                   },
+                   {
+                       "source":  "big/so4.jpg",
+                       "dest":  "assets/images/big/so4.jpg",
+                       "width":  500,
+                       "height":  333,
+                       "sizeKB":  18.6
+                   },
+                   {
+                       "source":  "big/so5.jpg",
+                       "dest":  "assets/images/big/so5.jpg",
+                       "width":  700,
+                       "height":  523,
+                       "sizeKB":  29.4
+                   },
+                   {
+                       "source":  "big/ts1.jpg",
+                       "dest":  "assets/images/big/ts1.jpg",
+                       "width":  1000,
+                       "height":  712,
+                       "sizeKB":  77.7
+                   },
+                   {
+                       "source":  "big/ts2.jpg",
+                       "dest":  "assets/images/big/ts2.jpg",
+                       "width":  1000,
+                       "height":  757,
+                       "sizeKB":  117.3
+                   },
+                   {
+                       "source":  "big/ts3.jpg",
+                       "dest":  "assets/images/big/ts3.jpg",
+                       "width":  1000,
+                       "height":  800,
+                       "sizeKB":  132.2
+                   },
+                   {
+                       "source":  "big/ts4.jpg",
+                       "dest":  "assets/images/big/ts4.jpg",
+                       "width":  289,
+                       "height":  174,
+                       "sizeKB":  22.7
+                   },
+                   {
+                       "source":  "big/ts5.jpg",
+                       "dest":  "assets/images/big/ts5.jpg",
+                       "width":  251,
+                       "height":  201,
+                       "sizeKB":  23.4
+                   },
+                   {
+                       "source":  "big/v1.jpg",
+                       "dest":  "assets/images/big/v1.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  70.3
+                   },
+                   {
+                       "source":  "big/v2.jpg",
+                       "dest":  "assets/images/big/v2.jpg",
+                       "width":  900,
+                       "height":  500,
+                       "sizeKB":  36.7
+                   },
+                   {
+                       "source":  "big/v5.jpg",
+                       "dest":  "assets/images/big/v5.jpg",
+                       "width":  1000,
+                       "height":  560,
+                       "sizeKB":  56
+                   },
+                   {
+                       "source":  "big/vf1.jpg",
+                       "dest":  "assets/images/big/vf1.jpg",
+                       "width":  700,
+                       "height":  700,
+                       "sizeKB":  44.7
+                   },
+                   {
+                       "source":  "big/vf2.jpg",
+                       "dest":  "assets/images/big/vf2.jpg",
+                       "width":  600,
+                       "height":  355,
+                       "sizeKB":  77.6
+                   },
+                   {
+                       "source":  "big/w1.jpg",
+                       "dest":  "assets/images/big/w1.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  89.9
+                   },
+                   {
+                       "source":  "big/w2.jpg",
+                       "dest":  "assets/images/big/w2.jpg",
+                       "width":  1000,
+                       "height":  711,
+                       "sizeKB":  108.8
+                   },
+                   {
+                       "source":  "big/w3.jpg",
+                       "dest":  "assets/images/big/w3.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  106.4
+                   },
+                   {
+                       "source":  "big/w4.jpg",
+                       "dest":  "assets/images/big/w4.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  125.4
+                   },
+                   {
+                       "source":  "big/w5.jpg",
+                       "dest":  "assets/images/big/w5.jpg",
+                       "width":  638,
+                       "height":  426,
+                       "sizeKB":  74.3
+                   },
+                   {
+                       "source":  "big/wf1.jpg",
+                       "dest":  "assets/images/big/wf1.jpg",
+                       "width":  679,
+                       "height":  500,
+                       "sizeKB":  32
+                   },
+                   {
+                       "source":  "big/wf2.jpg",
+                       "dest":  "assets/images/big/wf2.jpg",
+                       "width":  679,
+                       "height":  500,
+                       "sizeKB":  37.5
+                   },
+                   {
+                       "source":  "big/wf3.jpg",
+                       "dest":  "assets/images/big/wf3.jpg",
+                       "width":  879,
+                       "height":  318,
+                       "sizeKB":  27.7
+                   },
+                   {
+                       "source":  "big/wp2.jpg",
+                       "dest":  "assets/images/big/wp2.jpg",
+                       "width":  662,
+                       "height":  382,
+                       "sizeKB":  23.5
+                   },
+                   {
+                       "source":  "big/wp3.jpg",
+                       "dest":  "assets/images/big/wp3.jpg",
+                       "width":  1000,
+                       "height":  563,
+                       "sizeKB":  49.9
+                   },
+                   {
+                       "source":  "big/wp4.jpg",
+                       "dest":  "assets/images/big/wp4.jpg",
+                       "width":  1000,
+                       "height":  563,
+                       "sizeKB":  107.4
+                   },
+                   {
+                       "source":  "big/wp5.jpg",
+                       "dest":  "assets/images/big/wp5.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  100.5
+                   },
+                   {
+                       "source":  "big/wv1.jpg",
+                       "dest":  "assets/images/big/wv1.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  68.5
+                   },
+                   {
+                       "source":  "big/wv2.jpg",
+                       "dest":  "assets/images/big/wv2.jpg",
+                       "width":  1000,
+                       "height":  599,
+                       "sizeKB":  105.1
+                   },
+                   {
+                       "source":  "big/wv3.jpg",
+                       "dest":  "assets/images/big/wv3.jpg",
+                       "width":  1000,
+                       "height":  642,
+                       "sizeKB":  86.6
+                   },
+                   {
+                       "source":  "big/wv4.jpg",
+                       "dest":  "assets/images/big/wv4.jpg",
+                       "width":  1000,
+                       "height":  795,
+                       "sizeKB":  132.6
+                   },
+                   {
+                       "source":  "big/wv5.jpg",
+                       "dest":  "assets/images/big/wv5.jpg",
+                       "width":  681,
+                       "height":  332,
+                       "sizeKB":  40.1
+                   },
+                   {
+                       "source":  "big/zb1.jpg",
+                       "dest":  "assets/images/big/zb1.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  80.3
+                   },
+                   {
+                       "source":  "big/zb2.jpg",
+                       "dest":  "assets/images/big/zb2.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  72.8
+                   },
+                   {
+                       "source":  "big/zb3.jpg",
+                       "dest":  "assets/images/big/zb3.jpg",
+                       "width":  1000,
+                       "height":  750,
+                       "sizeKB":  87
+                   },
+                   {
+                       "source":  "small/aw1.jpg",
+                       "dest":  "assets/images/small/aw1.jpg",
+                       "width":  195,
+                       "height":  130,
+                       "sizeKB":  6.5
+                   },
+                   {
+                       "source":  "small/aw2.jpg",
+                       "dest":  "assets/images/small/aw2.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  6.3
+                   },
+                   {
+                       "source":  "small/aw3.jpg",
+                       "dest":  "assets/images/small/aw3.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  5.5
+                   },
+                   {
+                       "source":  "small/c3.jpg",
+                       "dest":  "assets/images/small/c3.jpg",
+                       "width":  195,
+                       "height":  143,
+                       "sizeKB":  25.8
+                   },
+                   {
+                       "source":  "small/c4.jpg",
+                       "dest":  "assets/images/small/c4.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  14.9
+                   },
+                   {
+                       "source":  "small/cb1.jpg",
+                       "dest":  "assets/images/small/cb1.jpg",
+                       "width":  195,
+                       "height":  154,
+                       "sizeKB":  30.8
+                   },
+                   {
+                       "source":  "small/cb2.jpg",
+                       "dest":  "assets/images/small/cb2.jpg",
+                       "width":  195,
+                       "height":  156,
+                       "sizeKB":  20.6
+                   },
+                   {
+                       "source":  "small/cb3.jpg",
+                       "dest":  "assets/images/small/cb3.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  24.8
+                   },
+                   {
+                       "source":  "small/cb4.jpg",
+                       "dest":  "assets/images/small/cb4.jpg",
+                       "width":  195,
+                       "height":  156,
+                       "sizeKB":  25.5
+                   },
+                   {
+                       "source":  "small/cb5.jpg",
+                       "dest":  "assets/images/small/cb5.jpg",
+                       "width":  195,
+                       "height":  158,
+                       "sizeKB":  21.8
+                   },
+                   {
+                       "source":  "small/mn1.jpg",
+                       "dest":  "assets/images/small/mn1.jpg",
+                       "width":  195,
+                       "height":  113,
+                       "sizeKB":  2.5
+                   },
+                   {
+                       "source":  "small/mn2.jpg",
+                       "dest":  "assets/images/small/mn2.jpg",
+                       "width":  195,
+                       "height":  140,
+                       "sizeKB":  5
+                   },
+                   {
+                       "source":  "small/mn3.jpg",
+                       "dest":  "assets/images/small/mn3.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  5.9
+                   },
+                   {
+                       "source":  "small/mn4.jpg",
+                       "dest":  "assets/images/small/mn4.jpg",
+                       "width":  195,
+                       "height":  197,
+                       "sizeKB":  5.9
+                   },
+                   {
+                       "source":  "small/mn5.jpg",
+                       "dest":  "assets/images/small/mn5.jpg",
+                       "width":  195,
+                       "height":  163,
+                       "sizeKB":  5.3
+                   },
+                   {
+                       "source":  "small/pc1.jpg",
+                       "dest":  "assets/images/small/pc1.jpg",
+                       "width":  195,
+                       "height":  105,
+                       "sizeKB":  4.5
+                   },
+                   {
+                       "source":  "small/pc2.jpg",
+                       "dest":  "assets/images/small/pc2.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  4.8
+                   },
+                   {
+                       "source":  "small/pvc1.jpg",
+                       "dest":  "assets/images/small/pvc1.jpg",
+                       "width":  195,
+                       "height":  176,
+                       "sizeKB":  9.4
+                   },
+                   {
+                       "source":  "small/pvc2.jpg",
+                       "dest":  "assets/images/small/pvc2.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  14.8
+                   },
+                   {
+                       "source":  "small/pvc3.jpg",
+                       "dest":  "assets/images/small/pvc3.jpg",
+                       "width":  195,
+                       "height":  277,
+                       "sizeKB":  16.6
+                   },
+                   {
+                       "source":  "small/pvc4.jpg",
+                       "dest":  "assets/images/small/pvc4.jpg",
+                       "width":  195,
+                       "height":  260,
+                       "sizeKB":  13.4
+                   },
+                   {
+                       "source":  "small/pvc5.jpg",
+                       "dest":  "assets/images/small/pvc5.jpg",
+                       "width":  195,
+                       "height":  260,
+                       "sizeKB":  9.9
+                   },
+                   {
+                       "source":  "small/rb1.jpg",
+                       "dest":  "assets/images/small/rb1.jpg",
+                       "width":  195,
+                       "height":  116,
+                       "sizeKB":  15.2
+                   },
+                   {
+                       "source":  "small/rb2.jpg",
+                       "dest":  "assets/images/small/rb2.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  14.2
+                   },
+                   {
+                       "source":  "small/rb4.jpg",
+                       "dest":  "assets/images/small/rb4.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  13.9
+                   },
+                   {
+                       "source":  "small/rb5.jpg",
+                       "dest":  "assets/images/small/rb5.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  12.7
+                   },
+                   {
+                       "source":  "small/rnb1.jpg",
+                       "dest":  "assets/images/small/rnb1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  23.5
+                   },
+                   {
+                       "source":  "small/rnb2.jpg",
+                       "dest":  "assets/images/small/rnb2.jpg",
+                       "width":  195,
+                       "height":  168,
+                       "sizeKB":  18.7
+                   },
+                   {
+                       "source":  "small/rnb4.jpg",
+                       "dest":  "assets/images/small/rnb4.jpg",
+                       "width":  195,
+                       "height":  122,
+                       "sizeKB":  19.7
+                   },
+                   {
+                       "source":  "small/sf1.jpg",
+                       "dest":  "assets/images/small/sf1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  5.4
+                   },
+                   {
+                       "source":  "small/sf2.jpg",
+                       "dest":  "assets/images/small/sf2.jpg",
+                       "width":  195,
+                       "height":  139,
+                       "sizeKB":  5.4
+                   },
+                   {
+                       "source":  "small/sf3.jpg",
+                       "dest":  "assets/images/small/sf3.jpg",
+                       "width":  195,
+                       "height":  130,
+                       "sizeKB":  4.8
+                   },
+                   {
+                       "source":  "small/sf4.jpg",
+                       "dest":  "assets/images/small/sf4.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  4.1
+                   },
+                   {
+                       "source":  "small/sf5.jpg",
+                       "dest":  "assets/images/small/sf5.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  4.1
+                   },
+                   {
+                       "source":  "small/so1.jpg",
+                       "dest":  "assets/images/small/so1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  4.3
+                   },
+                   {
+                       "source":  "small/so2.jpg",
+                       "dest":  "assets/images/small/so2.jpg",
+                       "width":  195,
+                       "height":  140,
+                       "sizeKB":  6.2
+                   },
+                   {
+                       "source":  "small/so3.jpg",
+                       "dest":  "assets/images/small/so3.jpg",
+                       "width":  195,
+                       "height":  126,
+                       "sizeKB":  4.9
+                   },
+                   {
+                       "source":  "small/so4.jpg",
+                       "dest":  "assets/images/small/so4.jpg",
+                       "width":  195,
+                       "height":  130,
+                       "sizeKB":  4.8
+                   },
+                   {
+                       "source":  "small/so5.jpg",
+                       "dest":  "assets/images/small/so5.jpg",
+                       "width":  165,
+                       "height":  123,
+                       "sizeKB":  3.3
+                   },
+                   {
+                       "source":  "small/ts1.jpg",
+                       "dest":  "assets/images/small/ts1.jpg",
+                       "width":  195,
+                       "height":  139,
+                       "sizeKB":  10.9
+                   },
+                   {
+                       "source":  "small/ts2.jpg",
+                       "dest":  "assets/images/small/ts2.jpg",
+                       "width":  195,
+                       "height":  148,
+                       "sizeKB":  15.4
+                   },
+                   {
+                       "source":  "small/ts3.jpg",
+                       "dest":  "assets/images/small/ts3.jpg",
+                       "width":  195,
+                       "height":  156,
+                       "sizeKB":  13.7
+                   },
+                   {
+                       "source":  "small/ts4.jpg",
+                       "dest":  "assets/images/small/ts4.jpg",
+                       "width":  195,
+                       "height":  117,
+                       "sizeKB":  10.6
+                   },
+                   {
+                       "source":  "small/ts5.jpg",
+                       "dest":  "assets/images/small/ts5.jpg",
+                       "width":  195,
+                       "height":  156,
+                       "sizeKB":  11.3
+                   },
+                   {
+                       "source":  "small/v1.jpg",
+                       "dest":  "assets/images/small/v1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  15.3
+                   },
+                   {
+                       "source":  "small/v2.jpg",
+                       "dest":  "assets/images/small/v2.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  23.6
+                   },
+                   {
+                       "source":  "small/v5.jpg",
+                       "dest":  "assets/images/small/v5.jpg",
+                       "width":  195,
+                       "height":  109,
+                       "sizeKB":  9.8
+                   },
+                   {
+                       "source":  "small/vf1.jpg",
+                       "dest":  "assets/images/small/vf1.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  22.7
+                   },
+                   {
+                       "source":  "small/vf2.jpg",
+                       "dest":  "assets/images/small/vf2.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  20.8
+                   },
+                   {
+                       "source":  "small/w1.jpg",
+                       "dest":  "assets/images/small/w1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  11.1
+                   },
+                   {
+                       "source":  "small/w2.jpg",
+                       "dest":  "assets/images/small/w2.jpg",
+                       "width":  195,
+                       "height":  139,
+                       "sizeKB":  11.8
+                   },
+                   {
+                       "source":  "small/w3.jpg",
+                       "dest":  "assets/images/small/w3.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  15.5
+                   },
+                   {
+                       "source":  "small/w4.jpg",
+                       "dest":  "assets/images/small/w4.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  15.7
+                   },
+                   {
+                       "source":  "small/w5.jpg",
+                       "dest":  "assets/images/small/w5.jpg",
+                       "width":  195,
+                       "height":  130,
+                       "sizeKB":  11.9
+                   },
+                   {
+                       "source":  "small/wf1.jpg",
+                       "dest":  "assets/images/small/wf1.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  26.6
+                   },
+                   {
+                       "source":  "small/wf2.jpg",
+                       "dest":  "assets/images/small/wf2.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  24.6
+                   },
+                   {
+                       "source":  "small/wf3.jpg",
+                       "dest":  "assets/images/small/wf3.jpg",
+                       "width":  195,
+                       "height":  160,
+                       "sizeKB":  26.3
+                   },
+                   {
+                       "source":  "small/wp1.jpg",
+                       "dest":  "assets/images/small/wp1.jpg",
+                       "width":  165,
+                       "height":  92,
+                       "sizeKB":  3.4
+                   },
+                   {
+                       "source":  "small/wp2.jpg",
+                       "dest":  "assets/images/small/wp2.jpg",
+                       "width":  165,
+                       "height":  95,
+                       "sizeKB":  3
+                   },
+                   {
+                       "source":  "small/wp3.jpg",
+                       "dest":  "assets/images/small/wp3.jpg",
+                       "width":  195,
+                       "height":  110,
+                       "sizeKB":  12.9
+                   },
+                   {
+                       "source":  "small/wp4.jpg",
+                       "dest":  "assets/images/small/wp4.jpg",
+                       "width":  195,
+                       "height":  110,
+                       "sizeKB":  14.4
+                   },
+                   {
+                       "source":  "small/wp5.jpg",
+                       "dest":  "assets/images/small/wp5.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  14.3
+                   },
+                   {
+                       "source":  "small/wv1.jpg",
+                       "dest":  "assets/images/small/wv1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  13.8
+                   },
+                   {
+                       "source":  "small/wv2.jpg",
+                       "dest":  "assets/images/small/wv2.jpg",
+                       "width":  195,
+                       "height":  117,
+                       "sizeKB":  14.3
+                   },
+                   {
+                       "source":  "small/wv3.jpg",
+                       "dest":  "assets/images/small/wv3.jpg",
+                       "width":  195,
+                       "height":  125,
+                       "sizeKB":  11.4
+                   },
+                   {
+                       "source":  "small/wv4.jpg",
+                       "dest":  "assets/images/small/wv4.jpg",
+                       "width":  195,
+                       "height":  155,
+                       "sizeKB":  14.5
+                   },
+                   {
+                       "source":  "small/wv5.jpg",
+                       "dest":  "assets/images/small/wv5.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  28.3
+                   },
+                   {
+                       "source":  "small/zb1.jpg",
+                       "dest":  "assets/images/small/zb1.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  15.6
+                   },
+                   {
+                       "source":  "small/zb2.jpg",
+                       "dest":  "assets/images/small/zb2.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  14.7
+                   },
+                   {
+                       "source":  "small/zb3.jpg",
+                       "dest":  "assets/images/small/zb3.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  15.2
+                   },
+                   {
+                       "source":  "small/zb4.jpg",
+                       "dest":  "assets/images/small/zb4.jpg",
+                       "width":  195,
+                       "height":  146,
+                       "sizeKB":  23.2
+                   },
+                   {
+                       "source":  "gallery/g10.jpg",
+                       "dest":  "assets/images/gallery/g10.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  41.8
+                   },
+                   {
+                       "source":  "gallery/g12.jpg",
+                       "dest":  "assets/images/gallery/g12.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  52.3
+                   },
+                   {
+                       "source":  "gallery/g14.jpg",
+                       "dest":  "assets/images/gallery/g14.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  53.5
+                   },
+                   {
+                       "source":  "gallery/g15.jpg",
+                       "dest":  "assets/images/gallery/g15.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  44.1
+                   },
+                   {
+                       "source":  "gallery/g16.jpg",
+                       "dest":  "assets/images/gallery/g16.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  54.6
+                   },
+                   {
+                       "source":  "gallery/g17.jpg",
+                       "dest":  "assets/images/gallery/g17.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  51.6
+                   },
+                   {
+                       "source":  "gallery/g20.jpg",
+                       "dest":  "assets/images/gallery/g20.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  12.9
+                   },
+                   {
+                       "source":  "gallery/g21.jpg",
+                       "dest":  "assets/images/gallery/g21.jpg",
+                       "width":  260,
+                       "height":  347,
+                       "sizeKB":  14.3
+                   },
+                   {
+                       "source":  "gallery/g22.jpg",
+                       "dest":  "assets/images/gallery/g22.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.7
+                   },
+                   {
+                       "source":  "gallery/g23.jpg",
+                       "dest":  "assets/images/gallery/g23.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  10
+                   },
+                   {
+                       "source":  "gallery/g24.jpg",
+                       "dest":  "assets/images/gallery/g24.jpg",
+                       "width":  260,
+                       "height":  462,
+                       "sizeKB":  16.8
+                   },
+                   {
+                       "source":  "gallery/g25.jpg",
+                       "dest":  "assets/images/gallery/g25.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  12.5
+                   },
+                   {
+                       "source":  "gallery/g26.jpg",
+                       "dest":  "assets/images/gallery/g26.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  10.3
+                   },
+                   {
+                       "source":  "gallery/g27.jpg",
+                       "dest":  "assets/images/gallery/g27.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  10.7
+                   },
+                   {
+                       "source":  "gallery/g28.jpg",
+                       "dest":  "assets/images/gallery/g28.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  12.9
+                   },
+                   {
+                       "source":  "gallery/g29.jpg",
+                       "dest":  "assets/images/gallery/g29.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.4
+                   },
+                   {
+                       "source":  "gallery/g30.jpg",
+                       "dest":  "assets/images/gallery/g30.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  9.3
+                   },
+                   {
+                       "source":  "gallery/g31.jpg",
+                       "dest":  "assets/images/gallery/g31.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.7
+                   },
+                   {
+                       "source":  "gallery/g32.jpg",
+                       "dest":  "assets/images/gallery/g32.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  9
+                   },
+                   {
+                       "source":  "gallery/g33.jpg",
+                       "dest":  "assets/images/gallery/g33.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.9
+                   },
+                   {
+                       "source":  "gallery/g34.jpg",
+                       "dest":  "assets/images/gallery/g34.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.6
+                   },
+                   {
+                       "source":  "gallery/g35.jpg",
+                       "dest":  "assets/images/gallery/g35.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  9.8
+                   },
+                   {
+                       "source":  "gallery/g36.jpg",
+                       "dest":  "assets/images/gallery/g36.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  9.7
+                   },
+                   {
+                       "source":  "gallery/g37.jpg",
+                       "dest":  "assets/images/gallery/g37.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  9
+                   },
+                   {
+                       "source":  "gallery/g38.jpg",
+                       "dest":  "assets/images/gallery/g38.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  8.6
+                   },
+                   {
+                       "source":  "gallery/g39.jpg",
+                       "dest":  "assets/images/gallery/g39.jpg",
+                       "width":  260,
+                       "height":  146,
+                       "sizeKB":  8.2
+                   },
+                   {
+                       "source":  "gallery/g42.jpg",
+                       "dest":  "assets/images/gallery/g42.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9.7
+                   },
+                   {
+                       "source":  "gallery/g43.jpg",
+                       "dest":  "assets/images/gallery/g43.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  11.5
+                   },
+                   {
+                       "source":  "gallery/g44.jpg",
+                       "dest":  "assets/images/gallery/g44.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  10.4
+                   },
+                   {
+                       "source":  "gallery/g46.jpg",
+                       "dest":  "assets/images/gallery/g46.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  10.2
+                   },
+                   {
+                       "source":  "gallery/g47.jpg",
+                       "dest":  "assets/images/gallery/g47.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9.8
+                   },
+                   {
+                       "source":  "gallery/g48.jpg",
+                       "dest":  "assets/images/gallery/g48.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9
+                   },
+                   {
+                       "source":  "gallery/g49.jpg",
+                       "dest":  "assets/images/gallery/g49.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  10.4
+                   },
+                   {
+                       "source":  "gallery/g50.jpg",
+                       "dest":  "assets/images/gallery/g50.jpg",
+                       "width":  260,
+                       "height":  195,
+                       "sizeKB":  9.8
+                   }
+               ],
+    "partial_slots":  [
+                          "wp1 (small valid, big blocked)",
+                          "zb4 (small valid, big blocked)"
+                      ],
+    "source":  "anushamdecors.com (HTTrack mirror)",
+    "summary":  {
+                    "valid_assets_copied":  235,
+                    "blocked_html_stubs_excluded":  35,
+                    "service_valid":  39,
+                    "clients_valid":  20,
+                    "unused_legacy_ui_sprites":  6,
+                    "brand_valid":  2,
+                    "small_valid":  71,
+                    "big_valid":  69,
+                    "gallery_valid":  34
+                },
+    "generated":  "2026-12-26T12:41:31+05:30",
+    "unavailable_product_slots":  [
+                                      "v3",
+                                      "v4",
+                                      "rb3",
+                                      "zb5",
+                                      "c1",
+                                      "c2",
+                                      "c5",
+                                      "rnb3",
+                                      "rnb5"
+                                  ]
+}

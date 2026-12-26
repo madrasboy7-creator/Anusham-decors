@@ -1,0 +1,15 @@
+# HTTrack mirror archive & temporary files (kept locally, excluded from deployment)
+anushamdecors.com/
+code.jquery.com/
+hts-cache/
+hts-log.txt
+backblue.gif
+fade.gif
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
