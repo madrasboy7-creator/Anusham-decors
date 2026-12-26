@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /anushamdecors.com/
+Disallow: /hts-cache/
+
+Sitemap: https://anushamdecors.com/sitemap.xml
