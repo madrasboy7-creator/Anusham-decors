@@ -10,7 +10,7 @@ import {
   SERVICE_REGIONS_SEED,
   SERVICES_SEED,
   SITE_SETTINGS_SEED,
-} from "../src/lib/seed/anusham-content";
+} from "./seed-data/anusham-content";
 
 function sqlStr(val: string | null | undefined): string {
   if (val === null || val === undefined) return "NULL";

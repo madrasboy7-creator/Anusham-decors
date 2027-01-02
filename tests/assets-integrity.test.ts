@@ -10,15 +10,15 @@ import {
   SERVICE_REGIONS_SEED,
   SERVICES_SEED,
   SITE_SETTINGS_SEED,
-} from "@/lib/seed/anusham-content";
+} from "../scripts/seed-data/anusham-content";
 
-const publicDir = path.resolve(process.cwd(), "public");
+const publicDirs = [
+  path.resolve(process.cwd(), "apps/web/public"),
+  path.resolve(process.cwd(), "apps/admin/public"),
+];
 
-function assertValidPublicImage(urlPath: string | null | undefined) {
-  if (!urlPath) return;
-  if (!urlPath.startsWith("/images/")) return;
-  const fullPath = path.join(publicDir, urlPath.replace(/^\/+/, ""));
-  expect(fs.existsSync(fullPath), `Missing public asset: ${urlPath}`).toBe(true);
+function assertValidBinaryImage(fullPath: string, label: string) {
+  expect(fs.existsSync(fullPath), `Missing asset: ${label}`).toBe(true);
   const buf = fs.readFileSync(fullPath);
   const isJpeg = buf[0] === 0xff && buf[1] === 0xd8;
   const isPng = buf[0] === 0x89 && buf[1] === 0x50;
@@ -28,8 +28,17 @@ function assertValidPublicImage(urlPath: string | null | undefined) {
     buf.subarray(8, 12).toString("ascii") === "WEBP";
   expect(
     isJpeg || isPng || isGif || isWebp,
-    `Invalid image header (possible HTML stub): ${urlPath}`
+    `Invalid image header (possible HTML stub): ${label}`
   ).toBe(true);
+}
+
+function assertValidPublicImage(urlPath: string | null | undefined) {
+  if (!urlPath) return;
+  if (!urlPath.startsWith("/images/")) return;
+  for (const publicDir of publicDirs) {
+    const fullPath = path.join(publicDir, urlPath.replace(/^\/+/, ""));
+    assertValidBinaryImage(fullPath, `${path.basename(path.dirname(publicDir))}:${urlPath}`);
+  }
 }
 
 describe("Migrated brand content and public assets integrity", () => {
@@ -39,6 +48,9 @@ describe("Migrated brand content and public assets integrity", () => {
     expect(SITE_SETTINGS_SEED.established_year).toBe(2012);
     expect(SITE_SETTINGS_SEED.contact_person).toBe("C. Mohan");
     expect(SITE_SETTINGS_SEED.whatsapp_number).toBe("919629444441");
+    expect(SITE_SETTINGS_SEED.brand_logo_url).toBe(
+      "/images/brand/anusham-logo-official.png"
+    );
 
     expect(PRODUCT_CATEGORIES_SEED).toHaveLength(16);
     expect(PRODUCT_CATEGORIES_SEED.filter((c) => c.catalogue_page === 1)).toHaveLength(7);
@@ -61,7 +73,21 @@ describe("Migrated brand content and public assets integrity", () => {
     ).toHaveLength(8);
   });
 
-  it("verifies every seeded image exists in public/images and is a valid binary image", () => {
+  it("verifies official brand logo and favicons exist in both standalone apps", () => {
+    assertValidPublicImage("/images/brand/anusham-logo-official.png");
+    for (const app of ["apps/web", "apps/admin"]) {
+      assertValidBinaryImage(
+        path.resolve(process.cwd(), app, "src/app/icon.png"),
+        `${app}/src/app/icon.png`
+      );
+      assertValidBinaryImage(
+        path.resolve(process.cwd(), app, "src/app/apple-icon.png"),
+        `${app}/src/app/apple-icon.png`
+      );
+    }
+  });
+
+  it("verifies every seeded image exists in both apps' public/images and is a valid binary image", () => {
     assertValidPublicImage(SITE_SETTINGS_SEED.brand_logo_url);
     assertValidPublicImage(SITE_SETTINGS_SEED.associated_brand_logo_url);
 

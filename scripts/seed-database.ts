@@ -13,7 +13,7 @@ import {
   SERVICE_REGIONS_SEED,
   SERVICES_SEED,
   SITE_SETTINGS_SEED,
-} from "../src/lib/seed/anusham-content";
+} from "./seed-data/anusham-content";
 
 async function main() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Official Anusham Decors Brand Palette */
+  --color-forest: #326009;
+  --color-forest-logo: #336109;
+  --color-forest-deep: #214006;
+  --color-natural: #4c6a24;
+  --color-lime: #9dc333;
+  --color-light-green: #b3d38e;
+  --color-gold: #cf9b63;
+  --color-white: #ffffff;
+  --color-ivory: #f8f7f0;
+  --color-ink: #1f2817;
+  --color-ink-muted: #56614a;
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  --brand-forest: #326009;
+  --brand-logo-bg: #336109;
+  --brand-natural: #4c6a24;
+  --brand-lime: #9dc333;
+  --brand-light-green: #b3d38e;
+  --brand-gold: #cf9b63;
+  --bg-ivory: #f8f7f0;
+  --bg-white: #ffffff;
+  --text-primary: #1f2817;
+  --text-muted: #56614a;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0efe4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b3d38e;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4c6a24;
+}

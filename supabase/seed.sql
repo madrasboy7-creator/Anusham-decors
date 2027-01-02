@@ -15,7 +15,7 @@ INSERT INTO public.site_settings (
   'default', 'Anusham Decors', 'Nekha Blinds', 'Printed Roller Blinds, Wooden Venetian Blinds & Triple Shade Blinds.',
   2012, 'Commitment in Quality Service', 'C. Mohan', 'Founder & Leadership',
   '+91-96294 44441', '+919629444441', '919629444441', NULL, NULL, NULL,
-  'Manufacturer and supplier of designer window coverings, curtains, wallpapers, exterior awnings, flooring and upholstery across South India and Goa.', 'Anusham Decors', '/images/brand/logo.jpg', '/images/brand/nekha.jpg', '{}'::jsonb
+  'Manufacturer and supplier of designer window coverings, curtains, wallpapers, exterior awnings, flooring and upholstery across South India and Goa.', 'Anusham Decors', '/images/brand/anusham-logo-official.png', '/images/brand/nekha.jpg', '{}'::jsonb
 )
 ON CONFLICT (singleton_key) DO UPDATE SET
   business_name = EXCLUDED.business_name,
